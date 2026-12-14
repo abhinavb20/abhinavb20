@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:079455,100:0077B5&height=220&section=header&text=Abhinav%20B&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Web%20Developer%20%7C%20MERN%20%7C%20Laravel%20%7C%20React&descAlignY=55&descSize=20"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=ABHINAV+B&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Full+Stack+Web+Developer+%7C+MERN+%7C+PHP+%7C+React&descSize=30&descAlign=50&descAlignY=65"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=079455&center=true&vCenter=true&repeat=true&width=800&lines=I+build+real-world%2C+production-ready+web+apps;MERN+Stack+Developer+%E2%80%94+MongoDB%2C+Express%2C+React%2C+Node;From+database+design+to+polished+UI;Laravel+%2B+React+%2B+MySQL+%2B+MongoDB;Always+shipping%2C+always+learning" />
 
